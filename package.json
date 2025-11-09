@@ -1,0 +1,12 @@
+{
+    "name": "MMM-Velib",
+    "version": "1.0.0",
+    "description": "A MagicMirror module to display Velib station status.",
+    "main": "MMM-Velib.js",
+    "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "Votre Nom",
+    "license": "MIT"
+  }
+  
